@@ -8,6 +8,8 @@
   </a>
 </p>
 
+<p align="center"><sub>Tip: Ctrl + Click (Mac: Cmd + Click) the button to open it in a new tab</sub></p>
+
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## ✨ About
